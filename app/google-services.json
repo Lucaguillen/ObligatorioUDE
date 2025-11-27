@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "622156324732",
+    "project_id": "obligatorioappmoviles",
+    "storage_bucket": "obligatorioappmoviles.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:622156324732:android:1d94eb56b8914912b88ef9",
+        "android_client_info": {
+          "package_name": "com.example.obligatorio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCi8JLDy6FOCAOjyJ5G3EmQhUmJXN1GoeQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
